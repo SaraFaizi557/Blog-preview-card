@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+:root {
+    /* ==== Colors ==== */
+    --yellow-color: hsl(47, 88%, 63%);
+    --white-color: hsl(0, 0%, 100%);
+    --grey-500: hsl(0, 0%, 42%);
+    --grey-900: hsl(0, 0%, 7%);
+
+    /* ==== Font Size ===== */
+    --para-font-size: 16px;
+
+    /* ==== Font Weights ===== */
+    --weight-bold: 500;
+    --weight-extra-bold: 800;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--yellow-color)
+}
+
+.main__container {
+    font-family: "Figtree", sans-serif;
+    background-color: var(--white-color);
+    border: 1px solid var(--grey-900);
+    max-width: 339px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 1rem;
+    box-shadow: 8px 8px 0px var(--grey-900);
+}
+
+.home__img {
+    border-radius: 10px;
+    width: 100%;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border-radius: .3rem;
+    width: 4.5rem;
+    background: var(--yellow-color);
+    padding: .3rem;
+    font-size: 1rem;
+}
+
+.para {
+    font-size: var(--para-font-size);
+    font-weight: var(--weight-bold);
+    color: var(--grey-900);
+}
+
+.heading {
+    font-size: 1.5rem;
+    font-weight: var(--weight-extra-bold);
+    color: var(--grey-900);
+}
+
+.para__2 {
+    font-size: var(--para-font-size);
+    font-weight: var(--weight-bold);
+    color: var(--grey-500);    
+}
+
+section.footer {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+}
+
+.profile__pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+
+
+@media screen and (max-width: 375px) {
+    body {
+        padding: 3%;
+    }
+    .main__container {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    body {
+        padding: 3%;
+    }
+    .heading {
+        font-size: 1.3rem;
+    }
+
+}
